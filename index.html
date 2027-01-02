@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Travellian</title>
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+  <header>
+    <section class="header">
+      <div class="container">
+        <nav class="header__nav">
+          <a href="./index.html"><img src="./img/Logo.png" alt="" class="header__logo"></a>
+          <ul class="header__list">
+            <li class="header__list-item">
+              <a href="" class="header__list-link">Home</a>
+            </li>
+            <li class="header__list-item">
+              <a href="" class="header__list-link">Explore</a>
+            </li>
+            <li class="header__list-item">
+              <a href="" class="header__list-link">Travel</a>
+            </li>
+            <li class="header__list-item">
+              <a href="" class="header__list-link">Blog</a>
+            </li>
+            <li class="header__list-item">
+              <a href="" class="header__list-link">Pricing</a>
+            </li>
+          </ul>
+          <ul class="header__btn">
+            <li class="header__btn-item">
+              <a href="" class="header__btn-link">Login</a>
+            </li>
+            <li class="header__btn-item">
+              <a href="" class="header__btn-link">Sign up</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content">
+          <h1 class="hero__title">Start your unforgettable
+            journey with us.</h1>
+          <p class="hero__text">The best travel for your jouney begins now</p>
+        </div>
+        <div class="hero__booking-bar" data-booking>
+          <form action="" class="hero__booking-bar__pannel" id="booking-panel">
+            <label class="hero__booking-field">
+              <span class="hero__booking-field__label">Destination</span>
+              <input type="text" class="hero__booking-field__input" value="Kyiv" required>
+            </label>
+
+            <label class="hero__booking-field">
+              <span class="hero__booking-field__label">Person</span>
+              <select class="hero__booking-field__input">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+            </label>
+
+            <label class="hero__booking-field">
+              <span class="hero__booking-field__label">Check in</span>
+              <input type="date" class="hero__booking-field__input" value="2026-01-01">
+            </label>
+
+            <label class="hero__booking-field">
+              <span class="hero__booking-field__label">Check out</span>
+              <input type="date" class="hero__booking-field__input" value="2026-01-01">
+            </label>
+          </form>
+          <button class="hero__booking-bar__trigger" type="button" aria-expanded="false" aria-controls="booking-panel">
+            <span>Book<br>Now</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
